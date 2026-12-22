@@ -97,7 +97,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             <input name="captcha">
         </p>
 
-        
+        <button type="submit">Hantar</button>
 
     </form>
 
