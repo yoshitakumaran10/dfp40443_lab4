@@ -82,7 +82,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
         <p>
             E-mel:
-            <input type="email" name="email"
+            <input type="text" name="email"
                    value="<?= escape($email) ?>">
         </p>
 
